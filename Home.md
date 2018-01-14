@@ -1,9 +1,5 @@
 # Welcome to the NUDevExtensions wiki!
 
-hi 
+NUDevExtensions is a side project that aims to improve the Unity C# experience.
 
-**bold** _italic_ ~~crossed~~ `code`
-```c#
-string test = "Look, this is C#!";
-Console.WriteLine(test);
-```
+To start using, see Getting Started.
