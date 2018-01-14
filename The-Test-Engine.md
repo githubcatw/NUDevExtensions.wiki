@@ -2,7 +2,7 @@
 
 Used for testing if the extensions are installed.
 
-To run it, copy this to ```Start()``` of any script (or just use the ready script).
+To run it, copy this to ```Start()``` of any script (or just use the [ready script](https://github.com/githubcatw/NUDevExtensions/wiki/Ready-Scripts#script-1---testengine)).
 ```c#
 testEngine te = new testEngine();
 te.test();
