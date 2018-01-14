@@ -1,5 +1,3 @@
-I am a footer
+**NUDevExtensions Wiki v2**
 
-**NUDevExtensions Wiki v1**
-
-**Made on 12/25/17**
+**Made on 01/14/18**
