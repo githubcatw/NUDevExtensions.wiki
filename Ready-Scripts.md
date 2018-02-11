@@ -11,7 +11,7 @@ using UnityEngine;
 using NUDevExtensions;
 
 public class Script1 : MonoBehaviour {
-        // Script from https://github.com/githubcatw/NUDevExtensions/wiki/Ready-Scripts
+        // From https://github.com/githubcatw/NUDevExtensions/wiki/Ready-Scripts
 
 	// Use this for initialization
 	void Start () {
