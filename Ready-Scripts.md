@@ -10,7 +10,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using NUDevExtensions;
 
-public class Test : MonoBehaviour {
+public class Script1 : MonoBehaviour {
+        // Script from https://github.com/githubcatw/NUDevExtensions/wiki/Ready-Scripts
 
 	// Use this for initialization
 	void Start () {
